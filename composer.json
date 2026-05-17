@@ -1,0 +1,58 @@
+{
+    "name": "banulakwin/filament-page-builder",
+    "description": "Filament admin panel for banulakwin/laravel-page-builder CMS content.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "filament", "cms", "page-builder", "admin"],
+    "homepage": "https://github.com/banulalakwindu/filament-page-builder",
+    "support": {
+        "issues": "https://github.com/banulalakwindu/filament-page-builder/issues",
+        "source": "https://github.com/banulalakwindu/filament-page-builder"
+    },
+    "require": {
+        "php": "^8.2",
+        "banulakwin/laravel-page-builder": "^1.0",
+        "filament/filament": "^5.0",
+        "illuminate/contracts": "^11.0|^12.0|^13.0",
+        "illuminate/database": "^11.0|^12.0|^13.0",
+        "illuminate/support": "^11.0|^12.0|^13.0"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.21",
+        "orchestra/testbench": "^9.0|^10.0|^11.0",
+        "phpstan/phpstan": "^2.0",
+        "phpunit/phpunit": "^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Banulakwin\\FilamentPageBuilder\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Banulakwin\\FilamentPageBuilder\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Banulakwin\\FilamentPageBuilder\\FilamentPageBuilderServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "preferred-install": "dist"
+    },
+    "scripts": {
+        "test": "phpunit",
+        "test:coverage": "phpunit --coverage-html coverage",
+        "pint": "pint",
+        "pint:check": "pint --test",
+        "phpstan": "phpstan analyse",
+        "analyse": "@phpstan",
+        "quality": ["@pint", "@phpstan", "@test"]
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

@@ -1,0 +1,62 @@
+parameters:
+    level: max
+    paths:
+        - src
+    bootstrapFiles:
+        - vendor/autoload.php
+    reportUnmatchedIgnoredErrors: false
+    ignoreErrors:
+        -
+            identifier: return.type
+            path: src/Resources/PageBuilderContents/PageBuilderContentResource.php
+        -
+            identifier: return.unusedType
+            path: src/Resources/PageBuilderContents/PageBuilderContentResource.php
+        -
+            identifier: nullCoalesce.offset
+            path: src/Resources/PageBuilderContents/PageBuilderContentResource.php
+        -
+            identifier: arrayValues.list
+            path: src/Resources/PageBuilderContents/PageBuilderContentResource.php
+        -
+            identifier: cast.string
+            path: src/Resources/PageBuilderContents/PageBuilderContentResource.php
+        -
+            identifier: return.type
+            path: src/Resources/PageBuilderContents/Pages/EditPageBuilderContent.php
+        -
+            identifier: argument.type
+            path: src/Resources/PageBuilderContents/Pages/EditPageBuilderContent.php
+        -
+            identifier: missingType.iterableValue
+            path: src/Resources/PageBuilderContents/Pages/EditPageBuilderContent.php
+        -
+            identifier: cast.string
+            path: src/Resources/PageBuilderContents/Pages/EditPageBuilderContent.php
+        -
+            identifier: class.notFound
+            path: src/Resources/PageBuilderContents/Pages/EditPageBuilderContent.php
+        -
+            identifier: method.nonObject
+            path: src/Resources/PageBuilderContents/Pages/EditPageBuilderContent.php
+        -
+            identifier: property.nonObject
+            path: src/Resources/PageBuilderContents/Pages/EditPageBuilderContent.php
+        -
+            identifier: function.alreadyNarrowedType
+            path: src/Resources/PageBuilderContents/Pages/EditPageBuilderContent.php
+        -
+            identifier: return.unusedType
+            path: src/Resources/PageBuilderContents/Pages/EditPageBuilderContent.php
+        -
+            identifier: cast.string
+            path: src/Resources/PageBuilderContents/Schemas/PageBuilderContentInfolist.php
+        -
+            identifier: method.notFound
+            path: src/Resources/PageBuilderContents/Schemas/PageBuilderContentInfolist.php
+        -
+            identifier: argument.type
+            path: src/Resources/PageBuilderContents/Schemas/PageBuilderContentInfolist.php
+        -
+            identifier: argument.type
+            path: src/Resources/PageBuilderContents/Tables/PageBuilderContentsTable.php
