@@ -13,11 +13,11 @@ Filament admin panel for CMS content managed by `banulakwin/laravel-page-builder
 ## Current package surface
 
 - Plugin: `Banulakwin\FilamentPageBuilder\FilamentPageBuilderPlugin`
-- Resource: `Banulakwin\FilamentPageBuilder\Resources\CmsPageContents\CmsPageContentResource`
+- Resource: `Banulakwin\FilamentPageBuilder\Resources\PageBuilderContents\PageBuilderContentResource`
 - Pages:
-  - `ListCmsPageContents`
-  - `EditCmsPageContent`
-  - `ViewCmsPageContent`
+  - `ListPageBuilderContents`
+  - `EditPageBuilderContent`
+  - `ViewPageBuilderContent`
 
 ### Current list-page UX
 
@@ -30,7 +30,7 @@ Filament admin panel for CMS content managed by `banulakwin/laravel-page-builder
 ### Current edit-page UX
 
 - Field type is resolved from `PageRegistry` config for the current row.
-- Field configs may include optional **`label`**, **`rules`** (Laravel string rules), **`meta`** (e.g. `aspect_ratio`, `crop`, `image_editor`, `width`/`height` hints), **`disk`**, and **`path`** (storage directory on that disk).
+- Field configs may include optional **`label`**, **`rules`** (Laravel string rules), **`meta`** (e.g. `aspect_ratio`, `crop`, `image_editor`, `width`/`height` hints), **`disk`**, and **`path`** (storage directory on that disk). `Banulakwin\PageBuilder\Support\CmsFieldRules` maps `rules` to Filament validation and file limits; images use `CommonImageUpload` with disk/path and meta-driven aspect ratio and cropping.
 - Scalar fields are type-aware: `text`, `textarea`, `url`, `color`, `image`, `richtext`.
 - `group` fields render schema-driven nested fields from config (supports nested `group` / `repeater`).
 - `repeater` fields render schema-driven item rows from config (supports nested `group` / `repeater`).

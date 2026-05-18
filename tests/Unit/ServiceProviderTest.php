@@ -13,7 +13,7 @@ use PHPUnit\Framework\Attributes\Test;
 class ServiceProviderTest extends TestCase
 {
     #[Test]
-    public function it_publishes_config_files(): void
+    public function it_registers_service_provider(): void
     {
         $this->assertTrue(class_exists(FilamentPageBuilderServiceProvider::class));
     }

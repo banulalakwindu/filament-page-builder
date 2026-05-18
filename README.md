@@ -72,6 +72,15 @@ use Banulakwin\FilamentPageBuilder\FilamentPageBuilderPlugin;
 
 ---
 
+## Notes
+
+- For repeater/group nested subfields, this package supports recursive JSON persistence while keeping config-defined shape.
+- If a custom field type needs a specialized component (e.g. media picker), extend the field component resolver in `EditPageBuilderContent`.
+
+Reusable helpers `CommonImageUpload` and `CommonRichEditor` under `Banulakwin\FilamentPageBuilder\Schemas` may be imported in app Filament forms.
+
+---
+
 ## Testing
 
 ```bash

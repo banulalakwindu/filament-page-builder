@@ -2,6 +2,17 @@
 
 All notable changes to `banulakwin/filament-page-builder` will be documented in this file.
 
+## 1.0.1 — 2026-05-18
+
+### Fixed
+
+- Corrected class paths and page names in `AGENTS.md` (`PageBuilderContents` / `PageBuilderContent*`).
+
+### Changed
+
+- Documented `CmsFieldRules` integration and custom field extension in `AGENTS.md` and `README.md`.
+- Renamed misleading unit test `it_publishes_config_files` to `it_registers_service_provider`.
+
 ## 1.0.0 — 2026-05-17
 
 ### Added
